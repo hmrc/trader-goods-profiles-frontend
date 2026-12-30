@@ -7,6 +7,7 @@ lazy val appName = "trader-goods-profiles-frontend"
 
 ThisBuild / majorVersion := 0
 ThisBuild / scalaVersion := "3.3.6"
+ThisBuild / dependencyOverrides ++= AppDependencies.overrides
 
 // Define base scalac options once
 val baseScalacOptions = Seq(
